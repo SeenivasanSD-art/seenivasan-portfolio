@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Seenivasan S, Food Technologist interested in food processing, product development, R&D and quality assurance.">
+  <meta name="theme-color" content="#f7f7f4">
+  <title>Seenivasan S | Food Technologist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f7f4;--paper:#fff;--ink:#20231f;--muted:#6d736b;--line:#dedfd8;--green:#345b45;--pale:#e8eee8;--max:1080px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}a:hover{color:var(--green)}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(247,247,244,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:800 15px Manrope,sans-serif;letter-spacing:-.04em}.brand span{color:var(--green)}
+    .navlinks{display:flex;align-items:center;gap:22px;font-size:12px;color:var(--muted)}.navlinks a{transition:color .2s}.navlinks a:hover{color:var(--green)}
+    .cvlink{border:1px solid var(--line);padding:9px 14px;border-radius:3px;color:var(--ink)!important}
+    .menu{display:none;background:none;border:0;font-size:24px;cursor:pointer}
+    .hero{padding:100px 0 86px;display:grid;grid-template-columns:1.35fr .65fr;gap:60px;align-items:center;min-height:590px}
+    .eyebrow,.num,.mono{font:11px "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+    h1{font:800 clamp(48px,7vw,82px)/.99 Manrope,sans-serif;letter-spacing:-.075em;margin:22px 0 20px;max-width:760px}
+    .role{font:500 clamp(17px,2vw,21px) Manrope,sans-serif;color:#50594f;margin-bottom:20px}
+    .intro{max-width:620px;color:var(--muted);font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;gap:9px;padding:12px 17px;border:1px solid var(--green);font-size:12px;font-weight:700;letter-spacing:.02em;transition:.2s}
+    .btn.primary{background:var(--green);color:#fff}.btn:hover{transform:translateY(-2px);background:#274735;color:#fff}.btn.secondary{border-color:var(--line)}
+    .portrait{width:min(310px,100%);aspect-ratio:4/5;margin-left:auto;background:linear-gradient(145deg,#e6ebe4,#d9e2d9);position:relative;border:1px solid #d1d9d0;overflow:hidden}
+    .portrait:after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,255,255,.45);pointer-events:none;z-index:2}
+    .portrait img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+    section{padding:72px 0;border-top:1px solid var(--line)}.section-head{display:grid;grid-template-columns:100px 1fr;gap:25px;margin-bottom:35px}
+    h2{font:700 clamp(29px,4vw,42px)/1.1 Manrope,sans-serif;letter-spacing:-.055em;margin:0}.section-sub{color:var(--muted);margin:10px 0 0;max-width:620px;font-size:14px}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:65px}.about-grid p{margin:0 0 15px;color:#5f665e}.facts{border-top:1px solid var(--line)}
+    .fact{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:13px}.fact span:first-child{color:var(--muted)}.fact strong{text-align:right;font-weight:600}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.card{background:var(--paper);border:1px solid var(--line);padding:23px;min-height:170px}
+    .card h3{font:700 18px Manrope,sans-serif;letter-spacing:-.03em;margin:12px 0 7px}.card p{font-size:13px;color:var(--muted);margin:0}.meta{font:10px "DM Mono",monospace;color:var(--green);text-transform:uppercase;letter-spacing:.07em}
+    .timeline{border-top:1px solid var(--line)}.item{display:grid;grid-template-columns:170px 1fr;gap:30px;padding:25px 0;border-bottom:1px solid var(--line)}
+    .date{font:11px "DM Mono",monospace;color:var(--muted);padding-top:4px}.item h3{font:700 18px Manrope,sans-serif;margin:0 0 4px;letter-spacing:-.03em}.item .where{font-size:13px;color:var(--green);margin-bottom:9px}.item p{margin:0;color:var(--muted);font-size:13px;max-width:730px}
+    .project{display:grid;grid-template-columns:60px 1fr auto;gap:18px;align-items:start;padding:22px 0;border-bottom:1px solid var(--line)}.project:first-child{border-top:1px solid var(--line)}
+    .project-no{font:12px "DM Mono",monospace;color:var(--green)}.project h3{font:700 19px Manrope,sans-serif;margin:0 0 7px;letter-spacing:-.035em}.project p{font-size:13px;color:var(--muted);margin:0;max-width:700px}
+    .taglist{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tag{background:var(--pale);color:#355b44;padding:6px 10px;font:10px "DM Mono",monospace;transition:background .2s}
+    a.tag:hover{background:#dce5dc}
+    .skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{padding:20px;background:var(--paper);border:1px solid var(--line)}.skill h3{font:700 15px Manrope;margin:0 0 12px}.skill p{font-size:12px;color:var(--muted);margin:0}
+    .callout{background:#e9eee8;padding:35px;display:flex;justify-content:space-between;align-items:center;gap:25px}.callout h3{font:700 25px Manrope;letter-spacing:-.05em;margin:0 0 6px}.callout p{color:var(--muted);font-size:13px;margin:0}
+    footer{padding:28px 0 40px;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:760px){.nav{height:64px}.menu{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg);padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px}.navlinks.open{display:flex}.hero{grid-template-columns:1fr;gap:38px;padding:70px 0 60px;min-height:0}.portrait{width:230px;margin:0}.section-head{grid-template-columns:45px 1fr;gap:12px}.about-grid{grid-template-columns:1fr;gap:25px}.item{grid-template-columns:1fr;gap:8px}.cards{grid-template-columns:1fr}.skillgrid{grid-template-columns:1fr 1fr}.project{grid-template-columns:35px 1fr}.project .meta:last-child{grid-column:2}.callout{align-items:flex-start;flex-direction:column}}
+    @media(max-width:430px){.wrap{width:min(100% - 32px,var(--max))}.skillgrid{grid-template-columns:1fr}h1{font-size:51px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#top">SEENIVASAN <span>S.</span></a>
+    <button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a class="cvlink" href="assets/Seenivasan_CV.pdf" target="_blank" rel="noopener">CV ↗</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <div class="wrap hero">
+    <div class="reveal">
+      <div class="eyebrow">Food technology · Product development · R&amp;D</div>
+      <h1>Seenivasan<br>S.</h1>
+      <div class="role">Food Technologist | Research &amp; Development</div>
+      <p class="intro">Interested in developing convenient, nutritious and shelf-stable food products by combining traditional food knowledge with modern processing technologies.</p>
+      <div class="actions">
+        <a class="btn primary" href="#research">Explore my work <span>↘</span></a>
+        <a class="btn secondary" href="#contact">Get in touch <span>↗</span></a>
+      </div>
+    </div>
+    <div class="portrait reveal">
+      <img src="assets/profile.jpg" alt="Seenivasan S, Food Technologist">
+    </div>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="num">01 / About</div><div><h2>Curious about food.<br>Focused on better products.</h2><p class="section-sub">A brief introduction to my background and professional interests.</p></div></div>
+    <div class="about-grid reveal">
+      <div>
+        <p>I am a Food Technology postgraduate with research experience in the development of ready-to-eat (RTE) traditional Indian foods. My work has focused on adapting familiar regional dishes for convenient consumption and improved shelf stability through retort processing.</p>
+        <p>I have practical exposure to dairy operations through an internship at Milky Mist Dairy, along with academic experience in food product development, processing, quality evaluation and research. I enjoy learning new processes, solving practical problems and working collaboratively in multidisciplinary teams.</p>
+        <p>My interests include food product development, thermal processing, food safety, quality assurance and research-driven innovation.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><span>Field</span><strong>Food Technology</strong></div>
+        <div class="fact"><span>Institution</span><strong>TNAU, Coimbatore</strong></div>
+        <div class="fact"><span>Research area</span><strong>RTE traditional foods</strong></div>
+        <div class="fact"><span>Career interests</span><strong>R&amp;D · QA · Product Development</strong></div>
+        <div class="fact"><span>Leadership</span><strong>University Hockey Team Captain</strong></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head"><div class="num">02 / Education</div><div><h2>Academic background</h2><p class="section-sub">Building a foundation in food science, processing and product innovation.</p></div></div>
+    <div class="timeline reveal">
+      <div class="item"><div class="date">POSTGRADUATE</div><div><h3>M.Tech. Food Technology</h3><div class="where">Tamil Nadu Agricultural University (TNAU), Coimbatore</div><p>Research focused on retort processing, development of ready-to-eat traditional Indian cuisines and shelf-life evaluation.</p></div></div>
+      <div class="item"><div class="date">UNDERGRADUATE</div><div><h3>B.Tech. Food Technology</h3><div class="where">Undergraduate degree</div><p>Research project: Extraction of anthocyanins from butterfly pea flower (<i>Clitoria ternatea</i>).</p></div></div>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><div class="num">03 / Experience</div><div><h2>Learning through industry</h2><p class="section-sub">Hands-on exposure to dairy processing, plant operations and quality checks.</p></div></div>
+    <div class="timeline reveal">
+      <div class="item"><div class="date">3-MONTH INTERNSHIP</div><div><h3>Food Technology Intern</h3><div class="where">Milky Mist Dairy Food Private Limited</div><p>Gained exposure to milk reception and processing operations, including sampling and quality checks for fat, SNF, acidity and MBRT. Observed chilling, pasteurization, cream separation, skim milk handling and ghee production documentation. Developed familiarity with plant hygiene, process monitoring, log sheets and ERP-based records.</p></div></div>
+    </div>
+  </div></section>
+
+  <section id="research"><div class="wrap">
+    <div class="section-head"><div class="num">04 / Research</div><div><h2>Traditional foods.<br>Modern processing.</h2><p class="section-sub">My postgraduate research explored retort processing as a route to develop shelf-stable versions of familiar regional foods.</p></div></div>
+    <div class="reveal">
+      <div class="project"><div class="project-no">01</div><div><h3>Studies on Retort Processing of Ready-to-Eat Traditional Indian Cuisines and Their Shelf-Life Evaluation</h3><p>Development and optimization of retort-processed RTE foods, followed by quality and shelf-life evaluation during ambient storage.</p><div class="taglist"><span class="tag">Retort processing</span><span class="tag">RSM optimization</span><span class="tag">Shelf-life evaluation</span><span class="tag">Quality analysis</span></div></div><div class="meta">M.Tech research</div></div>
+      <div class="project"><div class="project-no">02</div><div><h3>Seeraga Samba Biryani</h3><p>Development of a ready-to-eat traditional biryani using Seeraga Samba rice, with process optimization and evaluation of physicochemical, nutritional, microbiological and sensory quality.</p><div class="taglist"><span class="tag">Product development</span><span class="tag">Thermal processing</span><span class="tag">Food quality</span></div></div><div class="meta">RTE product</div></div>
+      <div class="project"><div class="project-no">03</div><div><h3>Sambar</h3><p>Development of a retort-processed ready-to-eat sambar, focusing on process suitability, product quality and storage stability.</p><div class="taglist"><span class="tag">Pulse-based food</span><span class="tag">Retort pouch</span><span class="tag">Storage study</span></div></div><div class="meta">RTE product</div></div>
+      <div class="project"><div class="project-no">04</div><div><h3>Arisi Paruppu Sadam</h3><p>Exploration of a traditional Kongu-region rice and pulse dish as a convenient ready-to-eat product, with evaluation of processing and quality characteristics.</p><div class="taglist"><span class="tag">Traditional cuisine</span><span class="tag">Product innovation</span><span class="tag">Shelf stability</span></div></div><div class="meta">RTE product</div></div>
+      <div class="project"><div class="project-no">05</div><div><h3>Anthocyanin Extraction from Butterfly Pea Flower</h3><p>Undergraduate research project on the extraction of natural anthocyanin pigments from butterfly pea flower (<i>Clitoria ternatea</i>).</p><div class="taglist"><span class="tag">Natural pigments</span><span class="tag">Anthocyanins</span><span class="tag">Extraction</span></div></div><div class="meta">B.Tech project</div></div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div class="num">05 / Skills</div><div><h2>Tools of the trade</h2><p class="section-sub">Technical knowledge and working strengths developed through coursework, research and industry exposure.</p></div></div>
+    <div class="skillgrid reveal">
+      <div class="skill"><h3>Food Processing</h3><p>Retort processing, thermal processing, milk processing and handling, process operations.</p></div>
+      <div class="skill"><h3>Quality &amp; Food Safety</h3><p>HACCP principles, SOPs, hygiene, sanitation, process monitoring and quality checks.</p></div>
+      <div class="skill"><h3>Food Analysis</h3><p>Physicochemical, microbiological and chemical analysis; sensory evaluation.</p></div>
+      <div class="skill"><h3>Packaging</h3><p>Retort pouch packaging, sealing and packaging quality considerations.</p></div>
+      <div class="skill"><h3>Research</h3><p>Product development, experimental planning, RSM and shelf-life studies.</p></div>
+      <div class="skill"><h3>Professional</h3><p>Adaptability, problem-solving, teamwork, communication and leadership.</p></div>
+    </div>
+  </div></section>
+
+  <section id="beyond"><div class="wrap">
+    <div class="section-head"><div class="num">06 / Beyond</div><div><h2>Leadership &amp; involvement</h2><p class="section-sub">Experiences beyond the laboratory that have shaped my teamwork and leadership.</p></div></div>
+    <div class="cards reveal">
+      <div class="card"><div class="meta">Leadership · Sports</div><h3>University Hockey Team Captain</h3><p>Developed teamwork, discipline, coordination and leadership through university-level hockey participation.</p></div>
+      <div class="card"><div class="meta">Event coordination</div><h3>Marathon Organizer</h3><p>Contributed to organizing and coordinating a marathon event.</p></div>
+      <div class="card"><div class="meta">Workshop</div><h3>Food Xplorer International Workshop</h3><p>Participated in an international workshop focused on food and related technical learning.</p></div>
+      <div class="card"><div class="meta">Volunteering</div><h3>GKNM Hospital Blood Donation</h3><p>Volunteered in blood donation-related activities.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-head"><div class="num">07 / Contact</div><div><h2>Let's talk about food.</h2><p class="section-sub">Open to opportunities and conversations in food technology, product development, R&amp;D and quality assurance.</p></div></div>
+    <div class="callout reveal"><div><h3>Have a project or opportunity?</h3><p>I'd be glad to connect and discuss how I can contribute.</p></div><a class="btn primary" href="mailto:seenivasan.sk.21@gmail.com">Email me ↗</a></div>
+    <div class="taglist">
+      <a class="tag" href="https://www.linkedin.com/in/seenivasan-s-a13248238" target="_blank" rel="noopener">LINKEDIN — SEENIVASAN S ↗</a>
+      <a class="tag" href="mailto:seenivasan.sk.21@gmail.com">EMAIL — SEENIVASAN.SK.21@GMAIL.COM</a>
+      <span class="tag">LOCATION — COIMBATORE, INDIA</span>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Seenivasan S. All rights reserved.</span><span>Designed as a personal portfolio · Built for GitHub Pages</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+  const menu=document.querySelector('.menu'), nav=document.querySelector('.navlinks');
+  menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open?'true':'false');menu.textContent=open?'×':'☰'});
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
